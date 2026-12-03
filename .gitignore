@@ -1,0 +1,14 @@
+# Compiled binaries
+school-app.exe
+*.exe
+
+# Test cookies
+cookies.txt
+staff.txt
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
